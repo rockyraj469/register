@@ -1,0 +1,11 @@
+{
+  "description": "AurumFX Trading Dashboard",
+  "repo": "https://github.com/rockyraj469/aurumfx-dashboard",
+  "owner": {
+    "username": "rockyraj469",
+    "email": "your-email@example.com"
+  },
+  "record": {
+    "CNAME": "tunnel-id-placeholder.cfargotunnel.com"
+  }
+}
